@@ -14,18 +14,18 @@ modId="neoforge"
 type="required"
 versionRange="[21.1.219,)"
 ordering="NONE"
-side="BOTH"
+side="SERVER"
 
 [[dependencies.bedtime]]
 modId="minecraft"
 type="required"
 versionRange="[1.21.1,1.21.2)"
 ordering="NONE"
-side="BOTH"
+side="SERVER"
 
 [[dependencies.bedtime]]
 modId="cloth_config"
 type="required"
 versionRange="[15.0.140,)"
 ordering="AFTER"
-side="BOTH"
+side="SERVER"
