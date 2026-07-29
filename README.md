@@ -8,7 +8,7 @@ Minecraft 1.21.1, NeoForge 21.1.219 or newer, and Cloth Config API 15.0.140 or n
 
 ## Installation side
 
-Client and server - required on both.
+Server-side only - works in singleplayer too.
 
 ## Configuration
 
