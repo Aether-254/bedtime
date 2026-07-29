@@ -3,27 +3,27 @@ loaderVersion="[4,)"
 license="MIT"
 
 [[mods]]
-modId="sleep_vote_skip"
+modId="bedtime"
 version="${version}"
-displayName="Sleep Vote Skip"
+displayName="BedTime"
 authors="Aether_254"
-description='''Starts a server-wide vote when a player sleeps and skips to morning after a majority votes yes.'''
+description='''Reports each player's sleep duration and wake-up time, with optional inclusion of skipped night time.'''
 
-[[dependencies.sleep_vote_skip]]
+[[dependencies.bedtime]]
 modId="neoforge"
 type="required"
 versionRange="[21.1.219,)"
 ordering="NONE"
 side="BOTH"
 
-[[dependencies.sleep_vote_skip]]
+[[dependencies.bedtime]]
 modId="minecraft"
 type="required"
 versionRange="[1.21.1,1.21.2)"
 ordering="NONE"
 side="BOTH"
 
-[[dependencies.sleep_vote_skip]]
+[[dependencies.bedtime]]
 modId="cloth_config"
 type="required"
 versionRange="[15.0.140,)"
